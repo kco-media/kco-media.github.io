@@ -66,26 +66,34 @@ footer b{color:#fff}footer a{color:var(--gold)}
 <p>పీఎఫ్, పెన్షన్, బీమా గురించి మీ సందేహం అడగండి. మీ పేరు, ఫోన్, ఈమెయిల్ అడగము. సమాధానాలు ఈ పేజీలోనే తెలుగులో, ఇంగ్లీష్‌లో ప్రచురిస్తాం.<br><span style="opacity:.85">Ask your PF / pension question. We don't ask your name, phone or email. Answers are published on this page in Telugu and English.</span></p></div></div>
 <section><div class="w" style="max-width:820px">
 <p class="note"><b>దయచేసి రాయకండి / Please don't write:</b> పుట్టిన తేదీ, యూఏఎన్, పీఎఫ్ ఖాతా నంబరు, ఆధార్, ఫోన్ నంబరు, బ్యాంక్ వివరాలు, మీ పూర్తి పేరు. – Date of birth, UAN, PF account number, Aadhaar, phone, bank details or your full name.</p>
-<form class="ask" id="askf" action="https://formsubmit.co/maniravi1625@gmail.com" method="POST">
-<input type="hidden" name="_subject" value="Ask KCO Media – కొత్త ప్రశ్న">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_next" value="https://kco-media.github.io/thanks.html">
-<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<form class="ask" id="askf" action="https://docs.google.com/forms/d/e/1FAIpQLSefCAvTquc99uBedJTDOo-lkgGd3pMvp9Nz31m8x-dDDavAiw/formResponse" method="POST">
 <label for="q">మీ ప్రశ్న / Your question *</label>
-<textarea id="q" name="ప్రశ్న (Question)" required maxlength="1500" placeholder="ఉదా: 9 ఏళ్ళ 8 నెలల సర్వీసు ఉంటే పెన్షన్ వస్తుందా?"></textarea>
+<textarea id="q" required maxlength="1500" placeholder="ఉదా: 9 ఏళ్ళ 8 నెలల సర్వీసు ఉంటే పెన్షన్ వస్తుందా?"></textarea>
 <label for="t">అంశం / Topic <small>(ఐచ్ఛికం / optional)</small></label>
-<select id="t" name="అంశం (Topic)"><option value="">ఎంచుకోండి / Choose</option><option>పెన్షన్ / Pension</option><option>విత్‌డ్రాయల్ &amp; క్లెయిమ్ / Withdrawal &amp; claims</option><option>ట్రాన్స్‌ఫర్ &amp; యూఏఎన్ / Transfer &amp; UAN</option><option>కుటుంబం, నామినేషన్, బీమా / Family, nomination, insurance</option><option>యజమాని సమస్య / Employer issue</option><option>ఇతర / Other</option></select>
+<select id="t"><option value="5">ఎంచుకోండి / Choose</option><option value="0">పెన్షన్ / Pension</option><option value="1">విత్‌డ్రాయల్ &amp; క్లెయిమ్ / Withdrawal &amp; claims</option><option value="2">ట్రాన్స్‌ఫర్ &amp; యూఏఎన్ / Transfer &amp; UAN</option><option value="3">కుటుంబం, నామినేషన్, బీమా / Family, nomination, insurance</option><option value="4">యజమాని సమస్య / Employer issue</option><option value="5">ఇతర / Other</option></select>
 <label for="n">గుర్తు పేరు – మీ సమాధానం వెతుక్కోడానికి / Nickname to find your answer <small>(ఐచ్ఛికం / optional, ఉదా: కర్నూలు రవి)</small></label>
-<input type="text" id="n" name="గుర్తు పేరు (Nickname)" maxlength="40" autocomplete="off">
+<input type="text" id="n" maxlength="40" autocomplete="off">
 <div class="warn" id="warn">మీ ప్రశ్నలో పొడవైన నంబరు (ఫోన్, యూఏఎన్, ఆధార్ లాంటిది) లేదా తేదీ ఉన్నట్టుంది. దయచేసి దాన్ని తీసేసి మళ్ళీ పంపండి. / Your question seems to contain a long number or a date (phone, UAN, Aadhaar or birth date). Please remove it and send again.</div>
-<button class="btn" type="submit" style="background:var(--g);color:#fff">ప్రశ్న పంపండి / Send question</button>
+<div class="warn" id="err">పంపడం కుదరలేదు. ఇంటర్నెట్ చూసి మళ్ళీ ప్రయత్నించండి. / Could not send. Please check your internet and try again.</div>
+<button class="btn" id="sb" type="submit" style="background:var(--g);color:#fff">ప్రశ్న పంపండి / Send question</button>
 <p class="en" style="margin-top:14px">ప్రతి ప్రశ్నకు వ్యక్తిగతంగా సమాధానం ఇవ్వలేకపోవచ్చు; చాలామందికి ఉపయోగపడే ప్రశ్నలకు సమాధానాలు ఇక్కడ ప్రచురిస్తాం. సమాధానాలు సాధారణ అవగాహన కోసం మాత్రమే – అధికారిక నిర్ణయం కాదు. / We may not answer every question; answers useful to many are published here. Answers are general guidance, not an official decision.</p>
 </form>
 <script>
+var TOP=[["\u0c2a\u0c46\u0c28\u0c4d\u0c37\u0c28\u0c4d", "\u0c2a\u0c46\u0c28\u0c4d\u0c37\u0c28\u0c4d"], ["\u200c\u0c21\u0c4d\u0c30\u0c3e\u0c2f\u0c32\u0c4d", "\u200c\u0c35\u0c3f\u0c24\u0c4d \u0c21\u0c4d\u0c30\u0c3e\u0c2f\u0c32\u0c4d"], ["\u0c1f\u0c4d\u0c30\u0c3e\u0c28\u0c4d\u0c38\u0c4d\u200c\u0c2b\u0c30\u0c4d", "\u0c1f\u0c4d\u0c30\u0c3e\u0c28\u0c4d\u0c38\u0c4d\u200c\u0c2b\u0c30\u0c4d"], ["\u0c15\u0c41\u0c1f\u0c41\u0c02\u0c2c \u0c15\u0c4d\u0c32\u0c46\u0c2f\u0c3f\u0c2e\u0c4d", "\u0c15\u0c41\u0c1f\u0c41\u0c02\u0c2c \u0c15\u0c4d\u0c32\u0c46\u0c2f\u0c3f\u0c2e\u0c4d"], ["\u0c39\u0c15\u0c4d\u0c15\u0c41\u0c32\u0c41", "\u0c39\u0c15\u0c4d\u0c15\u0c41\u0c32\u0c41"], ["\u0c07\u0c24\u0c30 / Other", "\u0c07\u0c24\u0c30 / Other"]], LAB=["\u0c2a\u0c46\u0c28\u0c4d\u0c37\u0c28\u0c4d / Pension", "\u0c35\u0c3f\u0c24\u0c4d\u200c\u0c21\u0c4d\u0c30\u0c3e\u0c2f\u0c32\u0c4d & \u0c15\u0c4d\u0c32\u0c46\u0c2f\u0c3f\u0c2e\u0c4d / Withdrawal & claims", "\u0c1f\u0c4d\u0c30\u0c3e\u0c28\u0c4d\u0c38\u0c4d\u200c\u0c2b\u0c30\u0c4d & \u0c2f\u0c42\u0c0f\u0c0e\u0c28\u0c4d / Transfer & UAN", "\u0c15\u0c41\u0c1f\u0c41\u0c02\u0c2c\u0c02, \u0c28\u0c3e\u0c2e\u0c3f\u0c28\u0c47\u0c37\u0c28\u0c4d, \u0c2c\u0c40\u0c2e\u0c3e / Family, nomination, insurance", "\u0c2f\u0c1c\u0c2e\u0c3e\u0c28\u0c3f \u0c38\u0c2e\u0c38\u0c4d\u0c2f / Employer issue", "\u0c07\u0c24\u0c30 / Other"];
 document.getElementById('askf').addEventListener('submit',function(ev){
- var t=document.getElementById('q').value+' '+document.getElementById('n').value;
- var bad=/\d[\d\s-]{8,}\d/.test(t)||/\d{1,2}[\/.-]\d{1,2}[\/.-](19|20)\d{2}/.test(t);
- var w=document.getElementById('warn'); if(bad){ev.preventDefault();w.style.display='block';w.scrollIntoView({behavior:'smooth',block:'center'});} else w.style.display='none';
+ ev.preventDefault();
+ var q=document.getElementById('q').value.trim(), n=document.getElementById('n').value.trim(), ti=+document.getElementById('t').value;
+ var t=q+' '+n, w=document.getElementById('warn'), er=document.getElementById('err'), b=document.getElementById('sb');
+ var bad=/\d[\d\s-]{8,}\d/.test(t)||/\b\d{1,2}[\/.-]\d{1,2}[\/.-](19|20)\d{2}\b/.test(t);
+ er.style.display='none';
+ if(bad){w.style.display='block';w.scrollIntoView({behavior:'smooth',block:'center'});return;}
+ w.style.display='none'; if(!q) return;
+ var p=new URLSearchParams();
+ p.append('entry.1636502996', q+'\n\nఅంశం / Topic: '+LAB[ti]+'\nగుర్తు పేరు / Nickname: '+(n||'-'));
+ p.append('entry.842427524', TOP[ti][0]); p.append('entry.1714171432', TOP[ti][1]);
+ b.disabled=true; b.textContent='పంపుతున్నాం… / Sending…';
+ fetch('https://docs.google.com/forms/d/e/1FAIpQLSefCAvTquc99uBedJTDOo-lkgGd3pMvp9Nz31m8x-dDDavAiw/formResponse',{method:'POST',mode:'no-cors',body:p}).then(function(){location.href='thanks.html';})
+ .catch(function(){er.style.display='block';b.disabled=false;b.textContent='ప్రశ్న పంపండి / Send question';});
 });
 </script>
 <h2 style="margin-top:40px">సమాధానాలు / Answers</h2><p class="sub">ప్రశ్న మీద నొక్కితే సమాధానం కనిపిస్తుంది. / Tap a question to see the answer.</p>
