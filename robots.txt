@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /thanks.html
 
-Sitemap: https://kco-media.github.io/sitemap.xml
+Sitemap: https://kcomedia.co.in/sitemap.xml
